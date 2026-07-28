@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import {Users, CalendarCheck, Wallet, BarChart3, ShieldCheck,} from "lucide-react";
+import {Users, CalendarCheck, Wallet, BarChart3, ShieldCheck, Clock3} from "lucide-react";
 
 import Container from "../common/Container";
 import SectionTitle from "../common/SectionTitle";

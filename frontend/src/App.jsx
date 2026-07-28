@@ -1,26 +1,17 @@
-import React from 'react'
-import Navbar from './components/LandingPage/Navbar'
-import Hero from './components/LandingPage/Hero'
-import Features from './components/LandingPage/Features';
-import HowItWorks from './components/LandingPage/Howitworks';
-// import Testimonials from './components/LandingPage/Testimonials';
-import FAQ from './components/LandingPage/FAQ';
-import Footer from './components/LandingPage/Footer';
+import { Routes, Route } from "react-router-dom";
 
-
+import LandingPage from "./pages/LandingPage";
+import Login from "./pages/Login";
 
 function App() {
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-white transition-all duration-300">
-      <Navbar />
-      <Hero/>
-      <Features/>
-      <HowItWorks/>
-      {/* <Testimonials/> */}
-      <FAQ/>
-      <Footer/>
+      <Routes>
+        <Route path="/" element={<LandingPage />} />
+        <Route path="/login" element={<Login />} />
+      </Routes>
     </div>
   );
 }
 
-export default App
+export default App;

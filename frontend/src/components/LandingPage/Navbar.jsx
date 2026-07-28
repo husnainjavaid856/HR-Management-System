@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { HiOutlineMenuAlt3, HiOutlineX } from "react-icons/hi";
 import { motion, AnimatePresence } from "framer-motion";
+import { Link } from "react-router-dom";
 
 import Container from "../common/Container";
 import Button from "../common/Button";
@@ -118,13 +119,14 @@ const Navbar = () => {
           {/* Right Side */}
           <div className="hidden lg:flex items-center gap-4">
             <ThemeToggle />
-
+          <Link to="/login">
             <button
               type="button"
               className="font-medium text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-all duration-300"
             >
               Login
             </button>
+            </Link>
 
             <Button>Get Started</Button>
           </div>
@@ -154,11 +156,11 @@ const Navbar = () => {
                 <div className="py-2">
                   <ThemeToggle />
                 </div>
-
+                <Link to="/login">
                 <button type="button" onClick={() => setIsOpen(false)}  className="w-full py-3 rounded-xl text-lg font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-blue-600 dark:hover:text-blue-400 transition-all duration-300">
                   Login
                 </button>
-
+                </Link>
                 <Button className="w-full justify-center" onClick={() => setIsOpen(false)}>
                   Get Started
                 </Button>
