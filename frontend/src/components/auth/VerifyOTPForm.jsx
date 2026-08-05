@@ -1,6 +1,7 @@
 import { useRef, useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import Button from "../common/Button";
+import { useNavigate } from "react-router-dom";
 
 const VerifyOTPForm = () => {
   const [otp, setOtp] = useState(["", "", "", "", "", ""]);
@@ -39,7 +40,7 @@ const VerifyOTPForm = () => {
       inputs.current[index - 1].focus();
     }
   };
-
+const navigate = useNavigate();
   const handlePaste = (e) => {
     const paste = e.clipboardData
       .getData("text")
@@ -67,7 +68,7 @@ const VerifyOTPForm = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    console.log("OTP:", otp.join(""));
+    navigate("/reset-password");
   };
 
   const resendOTP = () => {

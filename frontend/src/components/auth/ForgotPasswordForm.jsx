@@ -1,14 +1,16 @@
 import { Mail, ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
 import Button from "../common/Button";
+import { useNavigate } from "react-router-dom";
 
 const ForgotPasswordForm = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
 
     // API Call will be added later
-    console.log("Send OTP");
+    navigate("/verify-otp");
   };
+  const navigate = useNavigate();
 
   return (
     <form onSubmit={handleSubmit} className="space-y-6">
