@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import {
   Mail,
   Lock,
@@ -182,12 +183,12 @@ const Login = () => {
 
                 </label>
 
-                <button
-                  type="button"
-                  className="text-blue-600 hover:underline"
-                >
-                  Forgot Password?
-                </button>
+              <Link
+  to="/forgot-password"
+  className="text-blue-600 hover:underline"
+>
+  Forgot Password?
+</Link>
 
               </div>
 
@@ -207,19 +208,19 @@ const Login = () => {
 
             <div className="flex items-center my-8">
 
-              <div className="flex-1 h-px bg-slate-300 dark:bg-slate-700"></div>
+              {/* <div className="flex-1 h-px bg-slate-300 dark:bg-slate-700"></div> */}
 
-              <span className="px-4 text-slate-500">
+              {/* <span className="px-4 text-slate-500">
                 OR
-              </span>
+              </span> */}
 
-              <div className="flex-1 h-px bg-slate-300 dark:bg-slate-700"></div>
+              {/* <div className="flex-1 h-px bg-slate-300 dark:bg-slate-700"></div> */}
 
             </div>
 
             {/* Google */}
 
-            <button
+            {/* <button
               className="
               w-full
               py-3
@@ -233,7 +234,7 @@ const Login = () => {
               "
             >
               Continue with Google
-            </button>
+            </button> */}
 
           </motion.div>
 
